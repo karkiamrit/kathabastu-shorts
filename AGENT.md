@@ -31,6 +31,10 @@ hook, and end on a cliffhanger + "भाग N+1 चाँडै" unless it is th
 part to `parts`, and set `"status": "complete"` after the last part. Skip trend research
 (step 2) for a series part, but still obey every content rule.
 
+**Hold dates:** if the part due next has `not_before` (YYYY-MM-DD, Nepal time) later than
+today, this run must make and post NOTHING, send no notification, and end quietly (the owner
+posted early and that part waits for its own day). This overrides everything below.
+
 ## 1c. What makes a Kathabastu story (owner feedback, 2026-11-28)
 Stories must be ENGAGING, not plain "two friends chat, the end". Rotate genres across
 episodes and check `index.json` so the last 3 episodes are not the same genre:
