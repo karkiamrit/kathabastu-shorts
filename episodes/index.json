@@ -1,5 +1,23 @@
 [
  {
+  "slug": "2026-11-29-antim-bus-2",
+  "date": "2026-11-29",
+  "title": "रातको अन्तिम बस — भाग २",
+  "concept": "Series part 2/3 (owner-locked script): Vikas finds a self-lighting brass lantern and a warning note in the old woman's basket; the driver laughs it off and speeds toward a blind bend; the lantern flame turns red and a headlight-less truck roars past in a near miss; the mirror shows the old woman seated again, pointing ahead. Cliffhanger into भाग ३.",
+  "style": "night-thriller",
+  "series": "antim-bus",
+  "part": 2,
+  "manual": true,
+  "references": [
+   "Continuation of भाग १ (owner-approved locked script in episodes/series.json)"
+  ],
+  "links": {
+   "tiktok": "https://tiktok.com/@kathabastu/video/7713550471360744712",
+   "youtube": null,
+   "youtube_note": "upload_video rate-limited by YouTube on 2026-11-29 (2 attempts); not posted"
+  }
+ },
+ {
   "slug": "2026-11-28-antim-bus-1",
   "date": "2026-11-28",
   "title": "रातको अन्तिम बस — भाग १",

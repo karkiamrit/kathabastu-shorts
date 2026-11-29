@@ -4,7 +4,7 @@
   "genre": "mild horror / suspense, all ages, warm ending",
   "parts_total": 3,
   "status": "in_progress",
-  "next_part": 2,
+  "next_part": 3,
   "style": "night-thriller: reuse episodes/2026-11-28-antim-bus-1/story.js helpers (bRoad, bInterior, bConductor, bDriverBack, bMirror, bAama, bBasket, bTicket, bFrame('भाग N'), spot, bFog). Copy that file and change scenes.",
   "cast": {
    "narrator": "Ram y0MwmNFdzDdYeB1EYYkk",
@@ -31,6 +31,7 @@
    },
    {
     "part": 2,
+    "slug": "2026-11-29-antim-bus-2",
     "title": "भाग २ — टोकरीभित्र",
     "plan": "Recap hook in 2 s ('टोकरी आफैँ हल्लियो… भित्र के थियो?'). Vikas lifts the red cloth: an old brass lantern lights itself, plus a folded note: 'मोडमा बिस्तारै, कालीखोलामा रोक्नु।' Driver laughs it off, speeds up. Near a blind hairpin bend the lantern flame turns red; Vikas shouts 'बिस्तारै दाइ!'; driver brakes; a truck with no headlights roars past exactly where they would have been (near miss, no crash, no injuries). Silence. In the rear-view mirror the old woman is sitting in her seat again, pointing ahead: 'कालीखोला आयो, बाबु।' Cliffhanger. CTA: 'के उनी भूत हुन् कि रक्षक? भाग ३ मा थाहा पाउनुहोस्!'",
     "script": [
@@ -106,7 +107,12 @@
      ]
     ],
     "script_locked": true,
-    "visual_notes": "Lantern = new prop (brass, flame yellow then red). Note = small paper with the line written on it. Hairpin bend: dark truck without headlights rushes past, near miss only, no crash. Final shot: rear-view mirror shows aama seated again."
+    "visual_notes": "Lantern = new prop (brass, flame yellow then red). Note = small paper with the line written on it. Hairpin bend: dark truck without headlights rushes past, near miss only, no crash. Final shot: rear-view mirror shows aama seated again.",
+    "links": {
+     "tiktok": "https://tiktok.com/@kathabastu/video/7713550471360744712",
+     "youtube": null,
+     "youtube_note": "upload_video rate-limited by YouTube on 2026-11-29 (2 attempts); not posted"
+    }
    },
    {
     "part": 3,
