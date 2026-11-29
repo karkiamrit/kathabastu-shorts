@@ -105,6 +105,9 @@ Helpers available (engine/helpers.js, engine/comic.js):
   krishna, ram, ravan (sage:true for disguise), hanuman, deer, tree, hut, palace, chariot, flagH, lanka`
 - Add new characters/props in story.js when the story needs them (flat shapes, 6–8 px ink
   outlines, bold colours). Keep everything original.
+On-screen text never shows audio tags: `sub()`/`bubble()` strip `[whispers]` etc. automatically,
+but strip them yourself in any other text you draw (txt(), cards, notes).
+In exterior road scenes keep characters inside or beside the bus, never standing in the road.
 Layout rules: canvas 1080×1920; keep text between y=150 and y=1600 (TikTok UI covers the
 bottom ~320 px and the right ~120 px); captions ≥ 46 px; every spoken line also appears on
 screen (caption or bubble) so the video works on mute.

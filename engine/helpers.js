@@ -18,10 +18,12 @@ function txt(s,x,y,size,fill,o={}){X.save();X.font=`800 ${size}px ${o.f||"'Baloo
 function wrap(s,maxW){let ws=s.split(' '),L=[],cur='';for(const w of ws){let tt=cur?cur+' '+w:w;if(X.measureText(tt).width>maxW&&cur){L.push(cur);cur=w}else cur=tt}L.push(cur);return L}
 
 // narration subtitle card
-function sub(s,t0,t1,t,y=1330,size=58,bg=P.cream,fg=P.ink){if(t<t0||t>t1)return;let a=ss(t0,t0+0.2,t)*(1-ss(t1-0.2,t1,t));let sc=lerp(0.8,1,ss(t0,t0+0.25,t));X.save();X.font=`800 ${size}px Mukta`;let L=wrap(s,820);let lh=size*1.32;let w=Math.max(...L.map(l=>X.measureText(l).width))+90,h=L.length*lh+46;X.globalAlpha=a;X.translate(540,y);X.scale(sc,sc);X.fillStyle=P.ink;X.beginPath();X.roundRect(-w/2+10,-h/2+12,w,h,30);X.fill();rr(-w/2,-h/2,w,h,30,bg,7);X.fillStyle=fg;X.textAlign='center';X.textBaseline='middle';L.forEach((l,i)=>X.fillText(l,0,(i-(L.length-1)/2)*lh+5));X.restore()}
+// strip ElevenLabs audio tags like [whispers] from on-screen text
+function untag(s){return String(s).replace(/\[[^\]]*\]\s*/g,'').trim()}
+function sub(s,t0,t1,t,y=1330,size=58,bg=P.cream,fg=P.ink){if(t<t0||t>t1)return;s=untag(s);let a=ss(t0,t0+0.2,t)*(1-ss(t1-0.2,t1,t));let sc=lerp(0.8,1,ss(t0,t0+0.25,t));X.save();X.font=`800 ${size}px Mukta`;let L=wrap(s,820);let lh=size*1.32;let w=Math.max(...L.map(l=>X.measureText(l).width))+90,h=L.length*lh+46;X.globalAlpha=a;X.translate(540,y);X.scale(sc,sc);X.fillStyle=P.ink;X.beginPath();X.roundRect(-w/2+10,-h/2+12,w,h,30);X.fill();rr(-w/2,-h/2,w,h,30,bg,7);X.fillStyle=fg;X.textAlign='center';X.textBaseline='middle';L.forEach((l,i)=>X.fillText(l,0,(i-(L.length-1)/2)*lh+5));X.restore()}
 
 // speech bubble with tail + name tag
-function bubble(s,x,y,tx,ty,t0,t1,t,name,size=54){if(t<t0||t>t1)return;let a=ss(t0,t0+0.15,t)*(1-ss(t1-0.2,t1,t));let sc=lerp(0.7,1,ss(t0,t0+0.25,t));X.save();X.font=`800 ${size}px Mukta`;let L=wrap(s,760);let lh=size*1.3;let w=Math.max(...L.map(l=>X.measureText(l).width))+80,h=L.length*lh+50;X.globalAlpha=a;X.translate(x,y);X.scale(sc,sc);let lx=(tx-x),ly=(ty-y);
+function bubble(s,x,y,tx,ty,t0,t1,t,name,size=54){if(t<t0||t>t1)return;s=untag(s);let a=ss(t0,t0+0.15,t)*(1-ss(t1-0.2,t1,t));let sc=lerp(0.7,1,ss(t0,t0+0.25,t));X.save();X.font=`800 ${size}px Mukta`;let L=wrap(s,760);let lh=size*1.3;let w=Math.max(...L.map(l=>X.measureText(l).width))+80,h=L.length*lh+50;X.globalAlpha=a;X.translate(x,y);X.scale(sc,sc);let lx=(tx-x),ly=(ty-y);
  poly([-34,h/2-6,34,h/2-6,lx,ly],'#fff',6);rr(-w/2,-h/2,w,h,40,'#fff',6);poly([-27,h/2-12,27,h/2-12,lx*0.9,ly*0.9-8],'#fff',0);
  X.fillStyle=P.ink;X.textAlign='center';X.textBaseline='middle';X.font=`800 ${size}px Mukta`;L.forEach((l,i)=>X.fillText(l,0,(i-(L.length-1)/2)*lh+6));
  if(name){X.font=`800 36px Mukta`;let nw=X.measureText(name).width+40;rr(-w/2+20,-h/2-30,nw,54,18,P.crimson,5);X.fillStyle='#fff';X.fillText(name,-w/2+20+nw/2,-h/2-2)}
