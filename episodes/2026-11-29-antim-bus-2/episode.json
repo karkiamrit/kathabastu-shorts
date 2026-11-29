@@ -1,0 +1,27 @@
+{
+ "title": "रातको अन्तिम बस — भाग २",
+ "scenes": [
+  {"cues": [[0.4, ["n0"]]]},
+  {"cues": [[0.3, ["n1"]]]},
+  {"cues": [[0.3, ["n2"]], [4.2, ["k1"]]]},
+  {"cues": [[0.3, ["b1"]]]},
+  {"cues": [[0.3, ["d1"]], [4.4, ["n3"]]]},
+  {"cues": [[0.3, ["n4"]], [3.0, ["k2"]]]},
+  {"cues": [[0.3, ["n5"]], [4.4, ["d2"]]]},
+  {"cues": [[0.3, ["n6"]], [3.0, ["b2"]], [6.6, ["n7"]]]}
+ ],
+ "sfx": [
+  [0, 0.1, "reverse-whoosh-long-soft", -4], [0, 0.6, "bass-rumble-long", -6], [0, 0.9, "sting-minimal-long", -4],
+  [1, 0.1, "foley-fabric-slide", -3], [1, 1.9, "mechanical-latch-light", -4],
+  [2, 2.0, "shimmer-medium-bright", -2], [2, 2.6, "appear-materialise", -3], [2, 4.2, "impact-light-firm", -2],
+  [3, 0.1, "digital-interference", -12], [3, 0.5, "riser-1s-soft", -6], [3, 1.5, "shimmer-long-soft", -4],
+  [4, 0.1, "swipe-medium-firm", -4], [4, 4.0, "bass-rumble-medium", -6], [4, 4.4, "riser-1s-soft", -6],
+  [5, 0.2, "riser-1s-strong", -4], [5, 1.2, "bass-sub-drop-short", -6], [5, 3.0, "cinematic-drum-big", -6],
+  [6, 0.1, "mechanical-switch-heavy", -3], [6, 0.3, "cinematic-slam-big", -5], [6, 1.4, "whoosh-fast-hard", -2], [6, 2.0, "bass-sub-drop-medium", -6], [6, 4.4, "cinematic-metal-big", -6],
+  [7, 0.1, "shimmer-long-soft", -3], [7, 3.0, "sting-warm-long", -4], [7, 6.6, "bass-rumble-long", -8], [7, 7.6, "cinematic-thunder-big", -6], [7, 7.7, "sting-minimal-long", -3]
+ ],
+ "page_turn": false,
+ "drone": true,
+ "bells": [],
+ "flute": []
+}
