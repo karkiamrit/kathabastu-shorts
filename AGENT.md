@@ -35,6 +35,9 @@ part to `parts`, and set `"status": "complete"` after the last part. Skip trend 
 today, this run must make and post NOTHING, send no notification, and end quietly (the owner
 posted early and that part waits for its own day). This overrides everything below.
 
+**Owner feedback log:**
+- 2026-12-01: the `antim-bus` series (रातको अन्तिम बस) was cancelled after Part 2: "that idea didn't work so well". Make a fresh standalone story, not a continuation, and don't start another series until the owner asks for one.
+
 ## 1c. What makes a Kathabastu story (owner feedback, 2026-11-28)
 Stories must be ENGAGING, not plain "two friends chat, the end". Rotate genres across
 episodes and check `index.json` so the last 3 episodes are not the same genre:

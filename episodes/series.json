@@ -3,8 +3,8 @@
   "title": "रातको अन्तिम बस (The Last Night Bus)",
   "genre": "mild horror / suspense, all ages, warm ending",
   "parts_total": 3,
-  "status": "in_progress",
-  "next_part": 3,
+  "status": "cancelled",
+  "next_part": null,
   "style": "night-thriller: reuse episodes/2026-11-28-antim-bus-1/story.js helpers (bRoad, bInterior, bConductor, bDriverBack, bMirror, bAama, bBasket, bTicket, bFrame('भाग N'), spot, bFog). Copy that file and change scenes.",
   "cast": {
    "narrator": "Ram y0MwmNFdzDdYeB1EYYkk",
@@ -197,8 +197,9 @@
     ],
     "script_locked": true,
     "visual_notes": "Broken board 'कालीखोला चिया पसल' and stone bench. Landslide shown from a distance, nobody hurt. Newspaper clipping with an original drawing of aama. Lantern and basket fade out; fresh 2-rupee ticket on the seat.",
-    "not_before": "2026-12-01"
+    "cancelled": true
    }
-  ]
+  ],
+  "cancelled_note": "Owner 2026-12-01: Part 3 not needed, scrap it; the idea did not work so well. Do NOT make or post Part 3. The 2026-12-01 run must make a NEW standalone story instead (fresh idea, normal trend research + genre rotation)."
  }
 }
