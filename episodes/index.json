@@ -12,8 +12,9 @@
    "Kathabastu own format: original characters, all-ages folk story with a comment-prompt CTA"
   ],
   "links": {
-   "youtube": null,
-   "tiktok": null
+   "youtube": "https://www.youtube.com/watch?v=iY4-f4IfFPk",
+   "tiktok": "https://www.tiktok.com/@kathabastu",
+   "tiktok_note": "posted via Buffer (post id 6b140a4b7e8037647709f545) to the kathabastu TikTok channel; status 'sending' at time of this commit, link above is the channel (exact video URL not yet returned)"
   }
  },
  {
