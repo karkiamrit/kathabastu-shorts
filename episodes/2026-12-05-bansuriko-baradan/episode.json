@@ -1,0 +1,42 @@
+{
+ "title": "जंगलको पुरानो रूखले एउटै बालकलाई किन वरदान दियो?",
+ "scenes": [
+  {"cues": [[0.3, ["n0"]], [3.8, ["h0"]]]},
+  {"cues": [[0.3, ["n1"]], [3.5, ["s0"]]]},
+  {"cues": [[0.3, ["n2"]], [3.6, ["h1"]]]},
+  {"cues": [[0.3, ["d0"]], [3.8, ["n3"]]]},
+  {"cues": [[0.3, ["d1"]], [3.2, ["s1"]], [6.8, ["n4"]]]},
+  {"cues": [[0.3, ["d2"]], [2.8, ["h2"]], [5.2, ["n5"]], [8.2, ["s2"]]]},
+  {"cues": [[0.3, ["n6"]], [3.6, ["d3"]]]},
+  {"cues": [[0.3, ["n7"]], [3.2, ["n8"]]]}
+ ],
+ "sfx": [
+  [0, 0.1, "whoosh-fast-soft", -2],
+  [0, 0.6, "pop-medium-in", -2],
+  [1, 0.05, "foley-paper-slide", -2],
+  [1, 0.9, "shimmer-medium-sparkle", -3],
+  [2, 0.05, "foley-paper-slide", -2],
+  [2, 0.6, "whoosh-medium-hard", -2],
+  [3, 0.05, "foley-paper-slide", -2],
+  [4, 0.05, "foley-paper-slide", -2],
+  [4, 3.1, "riser-1s-soft", -3],
+  [4, 6.7, "whoosh-medium-hard", -2],
+  [5, 0.05, "foley-paper-slide", -2],
+  [5, 8.1, "shimmer-long-sparkle", -3],
+  [6, 0.05, "foley-paper-slide", -2],
+  [6, 0.2, "shimmer-medium-bright", -2],
+  [7, 0.05, "foley-paper-slide", -2],
+  [7, 3.15, "sting-bright-long", 0]
+ ],
+ "page_turn": false,
+ "drone": true,
+ "bells": [
+  [0, 0.3],
+  [7, 3.15]
+ ],
+ "flute": [
+  [2, 0.3, 7.0],
+  [6, 0.3, 6.8],
+  [7, 0.3, 6.8]
+ ]
+}
