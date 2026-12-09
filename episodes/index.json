@@ -13,8 +13,9 @@
    "Kathabastu own 'यदि...भए' format (yak-hatti, yomari, Krishna episodes) with a comment-prompt CTA"
   ],
   "links": {
-   "youtube": null,
-   "tiktok": null
+   "youtube": "https://www.youtube.com/watch?v=q4HgYqsueQE",
+   "tiktok": null,
+   "tiktok_note": "Buffer connector's upload_asset call failed with 'requires additional permissions, reconnect from connector settings' (checked twice); video.mp4 and the TikTok caption were sent directly to the owner to post by hand instead"
   }
  },
  {
