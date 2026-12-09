@@ -1,0 +1,38 @@
+{
+ "title": "सिको किन नजिकिँदै थियो?",
+ "scenes": [
+  {"cues": []},
+  {"cues": [[0.3, ["n0"]], [3.2, ["n1"]]]},
+  {"cues": [[0.3, ["n2"]], [3.7, ["n3"]]]},
+  {"cues": [[0.3, ["n4"]]]},
+  {"cues": [[0.3, ["h1"]], [4.6, ["n5"]], [8.1, ["n6"]]]},
+  {"cues": [[0.3, ["n7"]], [3.8, ["n8"]], [7.1, ["n9"]]]},
+  {"cues": [[0.3, ["d1"]], [3.2, ["n10"]], [6.0, ["n11"]], [8.8, ["n12"]]]},
+  {"cues": [[0.3, ["n13"]], [3.5, ["n14"]], [6.4, ["n15"]], [9.4, ["n16"]], [11.6, ["n17"]]]}
+ ],
+ "sfx": [
+  [0, 0.1, "riser-2s-strong", -3],
+  [0, 0.6, "sting-bold-long", -2],
+  [1, 0.05, "whoosh-slow-soft", -4],
+  [2, 0.1, "riser-2s-strong", -3],
+  [2, 3.6, "impact-light-firm", -2],
+  [3, 0.05, "whoosh-slow-soft", -4],
+  [3, 3.7, "sting-minimal-short", -2],
+  [4, 0.2, "sting-playful-short", -2],
+  [4, 4.55, "reverse-whoosh-medium-strong", -2],
+  [4, 4.6, "sting-bold-short", -1],
+  [5, 0.05, "foley-paper-slide", -2],
+  [5, 3.7, "riser-2s-soft", -3],
+  [6, 3.1, "impact-deep-hard", -1],
+  [6, 3.3, "riser-4s-strong", -2],
+  [6, 8.7, "impact-heavy-firm", -2],
+  [7, 0.2, "sting-warm-short", -3],
+  [7, 6.3, "reverse-whoosh-long-strong", -2],
+  [7, 9.3, "sting-bold-long", -1],
+  [7, 11.6, "sting-bright-long", 0]
+ ],
+ "page_turn": false,
+ "drone": true,
+ "bells": [],
+ "flute": []
+}
