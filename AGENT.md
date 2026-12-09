@@ -62,31 +62,48 @@ nothing political/hateful/gory/sexual, all-ages, made_for_kids=false) still appl
   episodes back to back — but when in doubt, pick suspense over a plain fable/what-if.
   "All-ages-friendly" means never gore, violence, or anything that would genuinely traumatize
   a young viewer — but within that limit, go for FULL suspense, not a tame one. Clarified
-  2026-12-09 after the owner reviewed a toned-down "rational rescue" sample and said it wasn't
-  suspenseful enough, and that the cancelled `antim-bus` (रातको अन्तिम बस) night-bus episodes —
-  basket that shakes by itself, lantern that lights itself, a ticket from 20 years ago, the old
-  woman reappearing in the mirror — were the right level of scary. That series was shelved
-  for story/pacing reasons (see its `cancelled_note`), not because it was too intense — its
-  SUSPENSE CRAFT is now the house target. Lean into genuine eeriness: unexplained phenomena
-  stacking up, a mystery object the audience (and characters) can't explain, things that
-  shouldn't move moving, a sense that something uncanny is actually present. It's fine for the
-  payoff to stay gently supernatural/ambiguous (a guardian spirit, something that still
-  happens on foggy nights) rather than always explaining the scare away rationally — reserve
-  a fully mundane explanation (like a lost traveller mistaken for a ghost) for maybe one in
-  three or four suspense episodes, not the default.
+  2026-12-09 after the owner reviewed two samples and gave two rounds of feedback (both
+  folded in below): first, that a toned-down "rational rescue" sample wasn't suspenseful
+  enough and that the cancelled `antim-bus` (रातको अन्तिम बस) night-bus episodes — basket that
+  shakes by itself, lantern that lights itself, a ticket from 20 years ago, the old woman
+  reappearing in the mirror — were the right level of scary (shelved for story/pacing reasons,
+  not for being too intense); second, that `antim-bus`'s actual payoff was still too safe —
+  the basket/lantern mystery was a good hook but it should have paid off as a real antagonist
+  (a bad/dangerous presence) that the characters had to survive or outwit, not just a sad
+  backstory revealed. Both notes point the same direction: lean into genuine eeriness, let the
+  threat be real, and do NOT default to resolving every scare into something safe,
+  sentimental, or explained away. A truly dangerous presence, a close call, or an ending where
+  the characters only barely get out is all in bounds, as long as nothing on screen is
+  graphic, gory, or violent — implication and atmosphere carry the fear, not depicted harm.
+- **Don't reuse the same suspense device.** `antim-bus` used a basket/lantern mystery; that
+  specific device is retired now that its craft has been absorbed into the house style above.
+  Each new suspense episode needs its own distinct hook mechanism — a sound, a reflection, a
+  shadow, a repeating/counting pattern, an object that shouldn't move, a person who shouldn't
+  be there, a photograph, a place that changes when unwatched, and so on. Check recent
+  episodes before picking one so the specific device doesn't repeat either.
+- **The ending does not have to deliver a message, and does not have to be safe or warm.**
+  A moral/lesson is optional, not a requirement — plenty of good suspense stories end on pure
+  resolution of the conflict (did they escape? did they win? what did it cost?) with no stated
+  lesson at all. Prefer ENDINGS THAT SHOCK: a twist the viewer doesn't see coming, a reveal
+  that recontextualizes everything before it, a win that isn't total, or a final beat that
+  re-opens the fear right as the audience thinks it's over. Avoid the easy, expected shapes:
+  "it was just a sad ghost/lost traveller all along," "they learned a nice lesson," "warm
+  family hug, the end." If a draft ending would be predictable to someone who's seen a few
+  Kathabastu episodes, it needs a stronger or more unexpected turn.
 - **Suspense must hold to the last beat, and build, not plateau.** Don't resolve the tension
-  early and coast on a moral. Each scene should raise the question further (what IS it? what's
-  inside? will it happen again?) — stack at least 2-3 escalating uncanny beats before any
-  reveal, right up to the final scene, then pay it off clearly on screen (every viewer,
-  including on mute, must be able to follow the resolution). A good gut-check: if you can
-  summarize the middle of the episode as "then nothing much happened for a while," add another
-  beat.
+  early and coast. Each scene should raise the question further (what IS it? what does it
+  want? will it happen again?) — stack at least 2-3 escalating uncanny/threatening beats
+  before any reveal, right up to the final scene, then land the twist/resolution clearly on
+  screen (every viewer, including on mute, must be able to follow it). A good gut-check: if
+  you can summarize the middle of the episode as "then nothing much happened for a while," add
+  another beat.
 - **Real plot, not a message with an event stapled to it.** Every script needs, explicitly:
   (1) a hook in the first 2s, (2) an inciting incident, (3) at least one complication or red
   herring that raises doubt or stakes, (4) rising tension/a ticking-clock element, (5) a
-  turn/reveal, (6) a clear resolution. If a script only has a thin situation plus a bolted-on
-  "moral", rewrite it — a one-line summary of the plot should sound like a real short story,
-  not a fable premise.
+  turn/reveal that genuinely surprises, (6) a resolution of the conflict — a stated moral is
+  optional and should be the exception, not the rule. If a script only has a thin situation
+  plus a bolted-on moral, rewrite it — a one-line summary of the plot should sound like a real
+  short story with real stakes, not a fable premise.
 - **Character consistency:** keep a running cast/design bible. When reusing a character
   (recurring across a series, or a character type like "the village boy") keep their name,
   colour palette, and silhouette identical across episodes — copy the helper function instead
