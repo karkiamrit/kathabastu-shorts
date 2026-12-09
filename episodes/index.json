@@ -14,8 +14,8 @@
   ],
   "links": {
    "youtube": "https://www.youtube.com/watch?v=q4HgYqsueQE",
-   "tiktok": null,
-   "tiktok_note": "Buffer connector's upload_asset call failed with 'requires additional permissions, reconnect from connector settings' (checked twice); video.mp4 and the TikTok caption were sent directly to the owner to post by hand instead"
+   "tiktok": "https://www.tiktok.com/@kathabastu",
+   "tiktok_note": "posted via Buffer (post id 6b196f9b5e4dedc7189fe15b) to the kathabastu TikTok channel after an initial upload_asset permission error cleared on retry; status 'sending' at time of this commit, link above is the channel (exact video URL not yet returned)"
   }
  },
  {
