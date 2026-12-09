@@ -60,14 +60,27 @@ nothing political/hateful/gory/sexual, all-ages, made_for_kids=false) still appl
 - **Genre skew:** default to all-ages-friendly suspense/thriller more often than before (not
   every episode, but the most common bucket now). Still rotate — don't run two suspense
   episodes back to back — but when in doubt, pick suspense over a plain fable/what-if.
-  "All-ages-friendly" means real tension (uncertainty, a ticking clock, something at stake),
-  never gore, violence, or a scare that would frighten a young child out of proportion to a
-  Short. A "ghost"/supernatural hook resolving into a warm, non-supernatural or gently
-  supernatural-but-benevolent twist (as in ghantaghar-rahasya) is the house style.
-- **Suspense must hold to the last beat.** Don't resolve the tension early and coast on a
-  moral. Keep the audience unsure of the outcome (is it dangerous? is it a ghost? will they
-  make it in time?) right up until the final scene's reveal, then pay it off clearly on
-  screen (every viewer, including on mute, must be able to follow the resolution).
+  "All-ages-friendly" means never gore, violence, or anything that would genuinely traumatize
+  a young viewer — but within that limit, go for FULL suspense, not a tame one. Clarified
+  2026-12-09 after the owner reviewed a toned-down "rational rescue" sample and said it wasn't
+  suspenseful enough, and that the cancelled `antim-bus` (रातको अन्तिम बस) night-bus episodes —
+  basket that shakes by itself, lantern that lights itself, a ticket from 20 years ago, the old
+  woman reappearing in the mirror — were the right level of scary. That series was shelved
+  for story/pacing reasons (see its `cancelled_note`), not because it was too intense — its
+  SUSPENSE CRAFT is now the house target. Lean into genuine eeriness: unexplained phenomena
+  stacking up, a mystery object the audience (and characters) can't explain, things that
+  shouldn't move moving, a sense that something uncanny is actually present. It's fine for the
+  payoff to stay gently supernatural/ambiguous (a guardian spirit, something that still
+  happens on foggy nights) rather than always explaining the scare away rationally — reserve
+  a fully mundane explanation (like a lost traveller mistaken for a ghost) for maybe one in
+  three or four suspense episodes, not the default.
+- **Suspense must hold to the last beat, and build, not plateau.** Don't resolve the tension
+  early and coast on a moral. Each scene should raise the question further (what IS it? what's
+  inside? will it happen again?) — stack at least 2-3 escalating uncanny beats before any
+  reveal, right up to the final scene, then pay it off clearly on screen (every viewer,
+  including on mute, must be able to follow the resolution). A good gut-check: if you can
+  summarize the middle of the episode as "then nothing much happened for a while," add another
+  beat.
 - **Real plot, not a message with an event stapled to it.** Every script needs, explicitly:
   (1) a hook in the first 2s, (2) an inciting incident, (3) at least one complication or red
   herring that raises doubt or stakes, (4) rising tension/a ticking-clock element, (5) a
