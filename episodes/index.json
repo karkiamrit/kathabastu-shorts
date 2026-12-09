@@ -1,5 +1,23 @@
 [
  {
+  "slug": "2026-12-09-kanchi-skul",
+  "date": "2026-12-09",
+  "title": "यदि बाख्राले एक दिन स्कुल गइन् भने?",
+  "concept": "यदि...भए what-if comedy (genre rotation, unused bucket; last 3 episodes were thriller/mystery, folk tale/mythology, heartfelt drama): Kanchi, a village boy Sanu's pet goat, goes to school for a day. She eats the copybook and a pencil, chaos follows, but wins the running race outright. Restless sitting still, she watches the hills through the window; that evening Sanu takes her back to the hillside, where she's happiest grazing. Warm twist: everyone has their own place where they're truly happy. All ages, no twist-horror.",
+  "style": "folk-art",
+  "references": [
+   "Genre rotation (owner rule 2026-11-28): last 3 episodes were thriller/mystery, folk tale/mythology, heartfelt drama, so this run picked the unused 'यदि...भए what-if comedy' bucket",
+   "Research (Dec 2026): no single this-week viral video confirmed, but 2026 Indian/Nepali Shorts trend toward episodic, shared-context short-form formats (Google 'Great Indian Watch-Along' 2026 trend report) and strong demand for short, punchy comedy over long-form (Kathmandu Post, 9 Feb 2026, 'youth audience turning away from long-form comedy')",
+   "No major Nepali festival falls in the next 2 weeks (Poush 1, 2083 BS is 16 Dec; Maghe Sankranti is mid-Jan 2027), so this run used the open 'what-if' slot instead of a festival hook",
+   "Reuses the existing goat/boy character helpers from episodes/2026-12-01-chatur-bakhri and engine/helpers.js",
+   "Kathabastu own 'यदि...भए' format (yak-hatti, yomari, Krishna episodes) with a comment-prompt CTA"
+  ],
+  "links": {
+   "youtube": null,
+   "tiktok": null
+  }
+ },
+ {
   "slug": "2026-12-07-ghantaghar-rahasya",
   "date": "2026-12-07",
   "title": "रातको बाह्र बज्दा घण्टाघर आफैं किन बज्छ?",
