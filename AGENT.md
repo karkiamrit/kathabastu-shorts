@@ -52,6 +52,50 @@ series of 2–5 parts up front: write every part's plan into `episodes/series.js
 (same schema as `antim-bus`), make part 1 now, and the next scheduled runs continue it.
 Each part must stand on its own as a satisfying 60–90 s watch.
 
+## 1d. Content pivot (owner request, 2026-12-09)
+The owner is pivoting the channel toward better-crafted stories. This supersedes 1c wherever
+they conflict; 1c's content rules (no real figures, no copyrighted IP, reverent deities,
+nothing political/hateful/gory/sexual, all-ages, made_for_kids=false) still apply in full.
+
+- **Genre skew:** default to all-ages-friendly suspense/thriller more often than before (not
+  every episode, but the most common bucket now). Still rotate — don't run two suspense
+  episodes back to back — but when in doubt, pick suspense over a plain fable/what-if.
+  "All-ages-friendly" means real tension (uncertainty, a ticking clock, something at stake),
+  never gore, violence, or a scare that would frighten a young child out of proportion to a
+  Short. A "ghost"/supernatural hook resolving into a warm, non-supernatural or gently
+  supernatural-but-benevolent twist (as in ghantaghar-rahasya) is the house style.
+- **Suspense must hold to the last beat.** Don't resolve the tension early and coast on a
+  moral. Keep the audience unsure of the outcome (is it dangerous? is it a ghost? will they
+  make it in time?) right up until the final scene's reveal, then pay it off clearly on
+  screen (every viewer, including on mute, must be able to follow the resolution).
+- **Real plot, not a message with an event stapled to it.** Every script needs, explicitly:
+  (1) a hook in the first 2s, (2) an inciting incident, (3) at least one complication or red
+  herring that raises doubt or stakes, (4) rising tension/a ticking-clock element, (5) a
+  turn/reveal, (6) a clear resolution. If a script only has a thin situation plus a bolted-on
+  "moral", rewrite it — a one-line summary of the plot should sound like a real short story,
+  not a fable premise.
+- **Character consistency:** keep a running cast/design bible. When reusing a character
+  (recurring across a series, or a character type like "the village boy") keep their name,
+  colour palette, and silhouette identical across episodes — copy the helper function instead
+  of redrawing from scratch. Record any new named recurring character's description (name,
+  role, colours, distinguishing design) in `episodes/characters.json` (create it if missing)
+  so later runs can match the look exactly.
+- **Visual style variation:** don't default to folk-art/comic every time. Pick whichever of
+  these fits the episode's mood best, and vary it across episodes:
+  - folk-art / comic-book (existing flat-shape style, engine/helpers.js + engine/comic.js) —
+    good for daytime, fable, festival, lighter what-if stories.
+  - "crystal clay" 3D-look — glossy claymation/crystal feel faked in 2D canvas: soft radial
+    highlights, rim-light gradients, rounded specular dots on shapes, deeper ambient-occlusion
+    shadows under forms, slightly desaturated/cool backgrounds. Good for suspense/thriller,
+    night scenes, mystery mood.
+  - "lego" brick style — characters and props built from blocky rectangular "bricks" with a
+    flat top-highlight + darker side-shading per brick, stud circles on visible top faces,
+    thick black outlines, bright saturated plastic colours. Good for lighter/comedic/kids
+    episodes or when a toy-playset feel suits the story.
+  Write the chosen style's shape helpers directly in that episode's story.js (reuse an
+  existing style's helpers only when the story and style match); don't force one style's
+  characters into another style's episode.
+
 ## 2. Research what is trending (10–15 min of searching, no more)
 - WebSearch (several queries, mode "standard", "extended" if thin): trending animated / 2D /
   cartoon YouTube Shorts and TikToks in Nepal and India this week; Nepali "what if" shorts;
