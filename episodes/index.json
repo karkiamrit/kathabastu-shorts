@@ -13,8 +13,9 @@
   ],
   "links": {
    "youtube": "",
-   "tiktok": "",
-   "tiktok_note": ""
+   "youtube_note": "Not uploaded: Windsor.ai YouTube connector is capped at 1 upload/day for this team, already used today by the kanchi-skul episode. Needs to be uploaded on a later run/day.",
+   "tiktok": "https://www.tiktok.com/@kathabastu",
+   "tiktok_note": "posted via Buffer (post id 6b197bf37c697fbfd9b62547) to the kathabastu TikTok channel; status 'sending' at time of this commit, link above is the channel (exact video URL not yet returned)"
   }
  },
  {
